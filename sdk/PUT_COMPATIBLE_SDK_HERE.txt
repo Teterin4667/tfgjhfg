@@ -1,0 +1,7 @@
+Expected compatible SDK layout:
+sdk/inc/script.h
+sdk/inc/natives.h
+sdk/lib/ScriptHookV.lib
+
+Do not use arbitrary SDK files. Confirm compatibility with the Script Hook V
+interface supported by the installed Five Star Port version before building.
